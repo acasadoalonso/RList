@@ -1,0 +1,6 @@
+.env
+.git
+.claude
+graft
+__pycache__
+*.md

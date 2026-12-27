@@ -1,0 +1,9 @@
+.env
+__pycache__/
+.venv/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# Per-machine Claude Code settings
+.claude/settings.local.json

@@ -1,0 +1,11 @@
+services:
+  rlist-mcp:
+    build: .
+    image: rlist-mcp:latest
+    container_name: rlist-mcp
+    restart: unless-stopped
+    ports:
+      - "9002:9001"
+    env_file:
+      - path: .env
+        required: false
